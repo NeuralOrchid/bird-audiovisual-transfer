@@ -144,7 +144,7 @@ class ImageTrainer:
             loss = self._train_epoch()
             loop_postfix['loss'] = loss
 
-            if epoch % 10 == 0:
+            if epoch % 100 == 0:
                 f1_score = self._val_epoch()
                 loop_postfix['f1 score'] = f1_score
 
@@ -297,7 +297,7 @@ class AudioTrainer:
             loss = self._train_epoch()
             loop_postfix['loss'] = loss
 
-            if epoch % 10 == 0:
+            if epoch % 100 == 0:
                 f1_score = self._val_epoch()
                 loop_postfix['f1 score'] = f1_score
 
@@ -511,7 +511,7 @@ class PairedTrainer:
             loss = self._train_epoch()
             loop_postfix['loss'] = loss
 
-            if epoch % 10 == 0:
+            if epoch % 100 == 0:
                 f1_score = self._val_epoch()
                 loop_postfix['f1 score'] = f1_score
 
@@ -997,7 +997,7 @@ class LateFusionTrainer:
             loss = self._train_epoch()
             loop_postfix['loss'] = loss
 
-            if epoch % 10 == 0:
+            if epoch % 100 == 0:
                 f1_score = self._val_epoch()
                 loop_postfix['f1 score'] = f1_score
 
